@@ -1,5 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
   <defs>
+    <style>
+      .snow { fill: #ffffff; }
+      .wire { stroke: #3a424a; }
+      .title { fill: #ffffff; }
+      .subtitle { fill: #9fb3c8; }
+      .author { fill: #6b7d8f; }
+
+      @media (prefers-color-scheme: light) {
+        .snow { fill: #94a3b8; }
+        .wire { stroke: #9ca3af; }
+        .title { fill: #1f2328; }
+        .subtitle { fill: #59636e; }
+        .author { fill: #6e7781; }
+      }
+    </style>
     <clipPath id="cardClip">
       <rect width="1200" height="260" rx="16"/>
     </clipPath>
@@ -22,11 +37,8 @@
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Background -->
-    <rect width="1200" height="260" fill="#1e2327"/>
-
     <!-- Falling snow (subtle, layered speeds & sizes) -->
-    <g fill="#ffffff">
+    <g class="snow">
       <circle cx="80" cy="-10" r="2.2" opacity="0.55">
         <animate attributeName="cy" from="-10" to="275" dur="7.5s" repeatCount="indefinite"/>
         <animate attributeName="cx" values="80;92;80" dur="4s" repeatCount="indefinite"/>
@@ -77,7 +89,7 @@
 
     <!-- Garland wire along the top -->
     <path d="M 0 6 Q 105 26 210 8 Q 310 28 410 8 Q 510 28 610 8 Q 710 28 810 8 Q 910 28 1010 8 Q 1105 26 1200 8"
-          fill="none" stroke="#3a424a" stroke-width="2"/>
+          fill="none" class="wire" stroke-width="2"/>
 
     <!-- Twinkling garland bulbs -->
     <g>
@@ -167,8 +179,8 @@
     </g>
 
     <!-- Text -->
-    <text x="600" y="125" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="600" fill="#ffffff">VK Zen</text>
-    <text x="600" y="180" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#9fb3c8">Патчи Morphe для ВКонтакте</text>
-    <text x="600" y="232" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#6b7d8f">PerfLite</text>
+    <text x="600" y="125" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="600" class="title">VK Zen</text>
+    <text x="600" y="180" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" class="subtitle">Патчи Morphe для ВКонтакте</text>
+    <text x="600" y="232" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" class="author">PerfLite</text>
   </g>
 </svg>
