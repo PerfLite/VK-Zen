@@ -5,7 +5,8 @@
 <p>
   <img src="https://img.shields.io/github/v/release/PerfLite/VK-Zen?style=flat-square" alt="release">
   <img src="https://img.shields.io/github/license/PerfLite/VK-Zen?style=flat-square" alt="license">
-  <img src="https://img.shields.io/github/languages/top/PerfLite/VK-Zen?style=flat-square" alt="language">
+  <img src="https://img.shields.io/github/languages/top/PerfLite/VK-Zen?style=flat-square" alt="java">
+  <img src="https://img.shields.io/badge/kotlin-19.5%25-7F52FF?style=flat-square" alt="kotlin">
   <img src="https://img.shields.io/github/stars/PerfLite/VK-Zen?style=flat-square" alt="stars">
   <img src="https://img.shields.io/github/downloads/PerfLite/VK-Zen/total?style=flat-square" alt="downloads">
 </p>
