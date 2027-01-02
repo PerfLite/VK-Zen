@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.4.2] - 2027-01-02
+
+### Нововведения
+- **Skip startup splash animation:** Новый патч для ускорения визуального входа — обнуляет `minDurationMillis` и `maxDurationMillis` (`1400 мс` → `0 мс`) и отключает стартовый виброотклик (`HapticType.NONE`) в `SplashScreenConfig`.
+
 ## [1.4.1] - 2027-01-02
 
 ### Нововведения

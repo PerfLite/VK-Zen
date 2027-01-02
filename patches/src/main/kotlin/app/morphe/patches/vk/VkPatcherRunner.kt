@@ -14,6 +14,7 @@ import app.morphe.patches.vk.video.videoQualityPatch
 import app.morphe.patches.vk.layout.blurControlPatch
 import app.morphe.patches.vk.layout.hideDonutPatch
 import app.morphe.patches.vk.layout.navigationPatch
+import app.morphe.patches.vk.layout.splashScreenPatch
 import app.morphe.patches.vk.misc.cloneAppPatch
 import app.morphe.patches.vk.misc.iconColorPatch
 import app.morphe.patches.vk.misc.nativePatch
@@ -102,6 +103,7 @@ fun main(args: Array<String>) {
             videoQualityPatch,
             navigationPatch,
             blurControlPatch,
+            splashScreenPatch,
             hideDonutPatch,
             imPrivacyPatch,
             backgroundPlaybackPatch,
